@@ -1,0 +1,13 @@
+{
+    "name": "dein-name/todo_boilerplate",
+    "description": "Nextcloud Vue 3 Boilerplate",
+    "license": "AGPL-3.0-or-later",
+    "require": {
+        "php": "^8.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "OCA\\TodoBoilerplate\\": "lib/"
+        }
+    }
+}

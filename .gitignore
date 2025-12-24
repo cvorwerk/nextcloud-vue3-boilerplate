@@ -1,0 +1,17 @@
+# NPM Depencies (Bloat)
+node_modules/
+npm-debug.log
+
+# Build Artefacts
+js/
+css/
+
+# Nextcloud specific / IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# temp files
+dist/
+*.log
